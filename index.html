@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <title>Super Clarissa</title>
+    <meta
+      name="claude:search"
+      content="A retro pixel-art 2D platform game in Italian. The player jumps into ten blocks, each revealing something the author loves, as a countdown to midnight and a New Year finale. Touch and keyboard controls, chiptune sound."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#16323a" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9' shape-rendering='crispEdges'%3E%3Cpath fill='%23f0bd4c' d='M4 0h1v9H4zM0 4h9v1H0zM2 2h5v5H2zM1 1h1v1H1zM7 1h1v1H7zM1 7h1v1H1zM7 7h1v1H7z'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="stage">
+        <canvas id="cv" aria-label="Gioco platform"></canvas>
+        <div id="hud" hidden>
+          <span
+            ><b id="cd">-10</b>
+            <em id="mz" style="font-style: normal">a mezzanotte</em></span
+          ><button id="mute" aria-label="Audio">AUDIO ON</button>
+        </div>
+        <div id="toast" role="status" hidden></div>
+        <button id="title">
+          <h1><small>SUPER</small>CLARISSA</h1>
+          <span class="sub">the 10 best things about a 10/10</span>
+          <p>PREMI START</p>
+        </button>
+        <div id="big" hidden></div>
+        <div id="flash"></div>
+      </div>
+      <div id="pad">
+        <div class="dir" id="dir">
+          <div class="key l" id="kl"><i></i></div>
+          <div class="key r" id="kr"><i></i></div>
+        </div>
+        <button id="jump" tabindex="-1">SALTA</button>
+      </div>
+      <div id="wish" hidden>
+        <h2></h2>
+        <p></p>
+        <small></small><button class="btn go" id="toPhoto">CONTINUA</button>
+      </div>
+      <div id="dlg" role="dialog" aria-modal="true" hidden></div>
+      <div id="end" hidden>
+        <div>
+          <div class="photo">
+            <canvas id="ph"></canvas><span id="cap"></span>
+          </div>
+          <h3>Le 10 cose, tutte insieme</h3>
+          <ol id="list"></ol>
+          <button class="btn go" id="again" style="justify-self: center">
+            RIGIOCA
+          </button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="dist/game.js"></script>
+  </body>
+</html>

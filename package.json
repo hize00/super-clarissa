@@ -1,0 +1,22 @@
+{
+  "name": "super-clarissa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/game.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "npm run build && python3 -m http.server 8000",
+    "format": "prettier --write \"src/**/*.ts\" index.html styles.css tsconfig.json package.json",
+    "format:check": "prettier --check \"src/**/*.ts\" index.html styles.css tsconfig.json package.json",
+    "test": "npm run typecheck"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  }
+}
